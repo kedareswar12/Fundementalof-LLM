@@ -1,0 +1,4 @@
+# ipykernal>=7.3.0
+ipykernel>=7.3.0
+python-dotenv>= 1.2.2
+google-genai>=2.18.1

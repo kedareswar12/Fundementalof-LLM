@@ -1,0 +1,22 @@
+[project]
+name = "fundamental-of-llms"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "asritha", email = "kedareswartiruveedhi@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-genai>=2.18.1",
+    "ipykernel>=7.3.0",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+fundamental-of-llms = "fundamental_of_llms:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
