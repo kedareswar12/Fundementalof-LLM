@@ -12,3 +12,6 @@ wheels/
 
 # env 
 .env
+
+./chain_of_thought.pdf
+chain_of_thought.pdf
